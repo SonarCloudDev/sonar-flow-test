@@ -1,0 +1,24 @@
+plugins {
+    id 'java'
+    id 'org.sonarqube' version '6.0.1.5171'
+}
+
+group = 'com.sonarflow.test'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+repositories {
+    mavenCentral()
+}
+
+sonar {
+    properties {
+        property 'sonar.projectKey', 'SonarCloudDev_sonar-flow-test'
+        property 'sonar.organization', 'sonarclouddev'
+        property 'sonar.host.url', 'https://sonarcloud.io'
+    }
+}
